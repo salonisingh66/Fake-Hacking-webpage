@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hacker Girl — Saloni Thakur (Simulation)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+
+  <div class="wrap">
+    <div class="panel" role="main" aria-label="Hacker Girl Simulation Panel">
+      <div class="left">
+        <div class="avatar" aria-hidden="true">ST</div>
+        <div class="name">Saloni Thakur</div>
+        <div class="role">Hacker Girl — Simulation</div>
+
+        <div class="legend">Enter a target (username / phone / site):</div>
+        <input id="targetInput" placeholder="e.g. instagram_user or +917000000001" />
+
+        <div class="controls">
+          <button id="beginBtn">Begin</button>
+          <button id="stopBtn" disabled>Stop</button>
+          <button id="clearBtn">Clear</button>
+        </div>
+
+        <div class="legend">Visual speed (affects binary & typing)</div>
+        <input id="speedRange" type="range" min="1" max="200" value="24" />
+
+        <div class="footer">
+          <strong>NOTE:</strong> This is purely fictional — for learning. Do not use to harm or impersonate anyone.
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="hdr">
+          <div class="title">Hacker Girl</div>
+          <div class="disclaimer">Simulation — ALL DATA IS FICTIONAL</div>
+        </div>
+
+        <div id="console" class="console" aria-live="polite" role="log"></div>
+
+        <div class="data-grid">
+          <div class="card">
+            <h4>Session Progress</h4>
+            <div class="progress"><div id="progressBar" class="bar"></div></div>
+            <div class="legend">Demo payload transfer</div>
+          </div>
+
+          <div class="card">
+            <h4>Fictional Leaks</h4>
+            <div id="fakeData" class="secret">-- nothing yet --</div>
+          </div>
+
+          <div class="card">
+            <h4>Demo Credentials</h4>
+            <div id="creds" class="secret">demo_user : demo_pass</div>
+          </div>
+
+          <div class="card">
+            <h4>Logs</h4>
+            <div id="logs" class="secret">no logs</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
